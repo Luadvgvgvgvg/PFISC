@@ -1,0 +1,12 @@
+C:\Users\lg854\Source\Repos\PROYECTO_FINAL_STSTEMAS\asdad\bin\Debug\asdad.exe.config
+C:\Users\lg854\Source\Repos\PROYECTO_FINAL_STSTEMAS\asdad\bin\Debug\asdad.exe
+C:\Users\lg854\Source\Repos\PROYECTO_FINAL_STSTEMAS\asdad\bin\Debug\asdad.pdb
+C:\Users\lg854\Source\Repos\PROYECTO_FINAL_STSTEMAS\asdad\bin\Debug\BibliotecaAlertas.dll
+C:\Users\lg854\Source\Repos\PROYECTO_FINAL_STSTEMAS\asdad\bin\Debug\BibliotecaMonitoreo.dll
+C:\Users\lg854\Source\Repos\PROYECTO_FINAL_STSTEMAS\asdad\bin\Debug\BibliotecaAlertas.pdb
+C:\Users\lg854\Source\Repos\PROYECTO_FINAL_STSTEMAS\asdad\bin\Debug\BibliotecaMonitoreo.pdb
+C:\Users\lg854\Source\Repos\PROYECTO_FINAL_STSTEMAS\asdad\obj\Debug\asdad.csproj.AssemblyReference.cache
+C:\Users\lg854\Source\Repos\PROYECTO_FINAL_STSTEMAS\asdad\obj\Debug\asdad.csproj.CoreCompileInputs.cache
+C:\Users\lg854\Source\Repos\PROYECTO_FINAL_STSTEMAS\asdad\obj\Debug\asdad.csproj.Up2Date
+C:\Users\lg854\Source\Repos\PROYECTO_FINAL_STSTEMAS\asdad\obj\Debug\asdad.exe
+C:\Users\lg854\Source\Repos\PROYECTO_FINAL_STSTEMAS\asdad\obj\Debug\asdad.pdb
